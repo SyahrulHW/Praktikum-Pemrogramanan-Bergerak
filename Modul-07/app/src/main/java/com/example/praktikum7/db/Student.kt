@@ -1,0 +1,7 @@
+package com.example.praktikum7.db
+
+data class Student(
+    val id: Int,
+    val name: String,
+    val age: Int
+)
