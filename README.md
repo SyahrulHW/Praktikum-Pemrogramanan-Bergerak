@@ -17,7 +17,7 @@ Repository ini berisi source code, dokumentasi, dan screenshot hasil praktikum M
 
 | Pertemuan | Topik | Source Code dan Screenshot |
 |---|---|---|
-| 01 | Praktikum Pertemuan 01 | [Folder](./pertemuan-01/) |
+| 01 | Praktikum Pertemuan 01 | [Folder](Modul-01) |
 | 02 | Praktikum Pertemuan 02 | [Folder](./pertemuan-02/) |
 | 03 | Praktikum Pertemuan 03 | [Folder](./pertemuan-03/) |
 | 04 | Praktikum Pertemuan 04 | [Folder](./pertemuan-04/) |
